@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Rahmat/OneDrive/Documents/Desktop/files/Membangun%20Model/mlruns/369375560153352498/4631b68681b641989c1ef2b7359de911/artifacts
+end_time: 1780994474399
+entry_point_name: ''
+experiment_id: '369375560153352498'
+lifecycle_stage: active
+run_id: 4631b68681b641989c1ef2b7359de911
+run_name: baseline_autolog
+run_uuid: 4631b68681b641989c1ef2b7359de911
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780993535371
+status: 3
+tags: []
+user_id: Rahmat
